@@ -1,7 +1,7 @@
 {
-  "version": "0224697a69a756e7",
-  "last_updated": "2026-11-30T03:00:39.638635",
-  "total_count": 7855,
+  "version": "e9c6aecebf53ffc8",
+  "last_updated": "2026-11-30T18:24:47.265391",
+  "total_count": 7916,
   "streamers": [
     {
       "id": "0000who",
@@ -556,6 +556,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "1zmfpdlwl",
+      "nick": "잉누^",
+      "fan_cnt": 1917,
+      "sub_cnt": 1
+    },
+    {
       "id": "20000song",
       "nick": "백만송♥",
       "fan_cnt": 65065,
@@ -832,6 +838,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "38317r",
+      "nick": "류아。",
+      "fan_cnt": 2155,
+      "sub_cnt": 21
+    },
+    {
       "id": "39doggymom",
       "nick": "[SU]강엄마",
       "fan_cnt": 3373,
@@ -938,6 +950,12 @@
       "nick": "초플링",
       "fan_cnt": 30059,
       "sub_cnt": 6
+    },
+    {
+      "id": "55689412y",
+      "nick": "연분",
+      "fan_cnt": 1192,
+      "sub_cnt": 9
     },
     {
       "id": "59590423",
@@ -1390,6 +1408,12 @@
       "sub_cnt": 13
     },
     {
+      "id": "aaaa0614",
+      "nick": "샤샤♥。",
+      "fan_cnt": 6767,
+      "sub_cnt": 8
+    },
+    {
       "id": "aaaa7979",
       "nick": "뿌하.",
       "fan_cnt": 8163,
@@ -1666,6 +1690,12 @@
       "sub_cnt": 4
     },
     {
+      "id": "afueo027",
+      "nick": "잠만보먹s",
+      "fan_cnt": 32,
+      "sub_cnt": 0
+    },
+    {
       "id": "afyyjj",
       "nick": "하연진♡",
       "fan_cnt": 8953,
@@ -1922,6 +1952,12 @@
       "nick": "쑤야_♡",
       "fan_cnt": 1381,
       "sub_cnt": 0
+    },
+    {
+      "id": "ak6006",
+      "nick": "천수이",
+      "fan_cnt": 2686,
+      "sub_cnt": 12
     },
     {
       "id": "akalraka",
@@ -2884,6 +2920,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "arcenciells",
+      "nick": "시에리",
+      "fan_cnt": 27,
+      "sub_cnt": 1
+    },
+    {
       "id": "archbebe",
       "nick": "포도당_",
       "fan_cnt": 4069,
@@ -3662,6 +3704,12 @@
       "nick": "User9387272",
       "fan_cnt": 23881,
       "sub_cnt": 0
+    },
+    {
+      "id": "banta251201",
+      "nick": "반타。",
+      "fan_cnt": 2291,
+      "sub_cnt": 152
     },
     {
       "id": "baqws1234",
@@ -5482,6 +5530,12 @@
       "sub_cnt": 136
     },
     {
+      "id": "chaeru75",
+      "nick": "채루",
+      "fan_cnt": 2214,
+      "sub_cnt": 224
+    },
+    {
       "id": "chaeyoon",
       "nick": "yoooooonnn",
       "fan_cnt": 1262,
@@ -5956,6 +6010,12 @@
       "sub_cnt": 44
     },
     {
+      "id": "chol21xc",
+      "nick": "VOD리자몽",
+      "fan_cnt": 35,
+      "sub_cnt": 0
+    },
+    {
       "id": "choni1004",
       "nick": "BJ지아♥",
       "fan_cnt": 1415,
@@ -6122,6 +6182,12 @@
       "nick": "옥탑과누냥",
       "fan_cnt": 4540,
       "sub_cnt": 0
+    },
+    {
+      "id": "chuming12",
+      "nick": "밍츄♡",
+      "fan_cnt": 2069,
+      "sub_cnt": 42
     },
     {
       "id": "chumingorv",
@@ -9988,6 +10054,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "dndus8305",
+      "nick": "꾸르밍_",
+      "fan_cnt": 1714,
+      "sub_cnt": 11
+    },
+    {
       "id": "dnenter",
       "nick": "다낭컴퍼니",
       "fan_cnt": 814,
@@ -10562,6 +10634,12 @@
       "nick": "올어바웃설이",
       "fan_cnt": 1971,
       "sub_cnt": 8
+    },
+    {
+      "id": "dove41222",
+      "nick": "임가영♪",
+      "fan_cnt": 798,
+      "sub_cnt": 20
     },
     {
       "id": "dovelykim",
@@ -11464,6 +11542,12 @@
       "sub_cnt": 2
     },
     {
+      "id": "ehdfuf1725",
+      "nick": "동렬01",
+      "fan_cnt": 1155,
+      "sub_cnt": 7
+    },
+    {
       "id": "ehdgha",
       "nick": "김동호...",
       "fan_cnt": 9373,
@@ -11648,6 +11732,12 @@
       "nick": "전소율",
       "fan_cnt": 2270,
       "sub_cnt": 25
+    },
+    {
+      "id": "ekdo1005",
+      "nick": "다애*",
+      "fan_cnt": 1162,
+      "sub_cnt": 7
     },
     {
       "id": "ekdud111",
@@ -13144,6 +13234,12 @@
       "sub_cnt": 2
     },
     {
+      "id": "gagman26",
+      "nick": "개그맨김정훈",
+      "fan_cnt": 544,
+      "sub_cnt": 38
+    },
+    {
       "id": "gagsub",
       "nick": "방송인이광섭",
       "fan_cnt": 4453,
@@ -13562,6 +13658,12 @@
       "nick": "레알마틴",
       "fan_cnt": 9814,
       "sub_cnt": 0
+    },
+    {
+      "id": "ghkdgusdk421",
+      "nick": "유림♡",
+      "fan_cnt": 5767,
+      "sub_cnt": 51
     },
     {
       "id": "ghkdud1617",
@@ -15592,6 +15694,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "hamhee",
+      "nick": "햄희",
+      "fan_cnt": 2513,
+      "sub_cnt": 18
+    },
+    {
       "id": "hamseo97",
       "nick": "퐁희",
       "fan_cnt": 3403,
@@ -16088,6 +16196,12 @@
       "nick": "집밥봉선생",
       "fan_cnt": 1926,
       "sub_cnt": 0
+    },
+    {
+      "id": "hch0922",
+      "nick": "디나이05",
+      "fan_cnt": 3719,
+      "sub_cnt": 2
     },
     {
       "id": "hchzzang",
@@ -17086,6 +17200,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "honoe1330",
+      "nick": "이치유♡",
+      "fan_cnt": 2417,
+      "sub_cnt": 44
+    },
+    {
       "id": "hoo21minz",
       "nick": "듣다자요",
       "fan_cnt": 2621,
@@ -17980,6 +18100,12 @@
       "sub_cnt": 1
     },
     {
+      "id": "iknet34",
+      "nick": "은빈♥",
+      "fan_cnt": 1730,
+      "sub_cnt": 28
+    },
+    {
       "id": "illala",
       "nick": "이플♥",
       "fan_cnt": 3810,
@@ -18224,6 +18350,12 @@
       "nick": "김프리メ",
       "fan_cnt": 39989,
       "sub_cnt": 0
+    },
+    {
+      "id": "imyeon06",
+      "nick": "뽐나연",
+      "fan_cnt": 1149,
+      "sub_cnt": 15
     },
     {
       "id": "imyooi",
@@ -19034,6 +19166,12 @@
       "nick": "젤린이♥",
       "fan_cnt": 7271,
       "sub_cnt": 1
+    },
+    {
+      "id": "jelly97",
+      "nick": "찌효",
+      "fan_cnt": 2569,
+      "sub_cnt": 37
     },
     {
       "id": "jem0507",
@@ -20716,6 +20854,12 @@
       "sub_cnt": 12
     },
     {
+      "id": "jyd0808",
+      "nick": "놈삐_",
+      "fan_cnt": 1550,
+      "sub_cnt": 16
+    },
+    {
       "id": "jyddaro",
       "nick": "연양이♥",
       "fan_cnt": 1465,
@@ -20750,6 +20894,12 @@
       "nick": "융서˚ㅁ˚",
       "fan_cnt": 1492,
       "sub_cnt": 0
+    },
+    {
+      "id": "jyssing",
+      "nick": "예란",
+      "fan_cnt": 3799,
+      "sub_cnt": 173
     },
     {
       "id": "jyty0311",
@@ -21676,6 +21826,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "khyoeunz",
+      "nick": "꼬꼬몽♡",
+      "fan_cnt": 1089,
+      "sub_cnt": 0
+    },
+    {
       "id": "ki9199",
       "nick": "문어",
       "fan_cnt": 1817,
@@ -21896,6 +22052,12 @@
       "nick": "꼬기!!",
       "fan_cnt": 4289,
       "sub_cnt": 0
+    },
+    {
+      "id": "kimghdus",
+      "nick": "모아?",
+      "fan_cnt": 1525,
+      "sub_cnt": 60
     },
     {
       "id": "kimgmlwls",
@@ -22990,6 +23152,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "knife83",
+      "nick": "개그맨복현규",
+      "fan_cnt": 637,
+      "sub_cnt": 231
+    },
+    {
       "id": "knj1ok",
       "nick": "BJ남준",
       "fan_cnt": 17832,
@@ -23144,6 +23312,12 @@
       "nick": "Stork송병구",
       "fan_cnt": 103455,
       "sub_cnt": 16
+    },
+    {
+      "id": "korin7",
+      "nick": "벨페_Belphe",
+      "fan_cnt": 1289,
+      "sub_cnt": 19
     },
     {
       "id": "kosb928",
@@ -23584,6 +23758,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "kur0ch4t",
+      "nick": "쿠로샤",
+      "fan_cnt": 1053,
+      "sub_cnt": 5
+    },
+    {
       "id": "kururin",
       "nick": "클하",
       "fan_cnt": 1497,
@@ -23710,6 +23890,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "kwuddlk",
+      "nick": "momo--3--",
+      "fan_cnt": 1110,
+      "sub_cnt": 29
+    },
+    {
       "id": "kwwwo0oa",
       "nick": "도욤♡",
       "fan_cnt": 16669,
@@ -23744,6 +23930,12 @@
       "nick": "sobat",
       "fan_cnt": 1114,
       "sub_cnt": 0
+    },
+    {
+      "id": "kyellddo",
+      "nick": "유즈얌",
+      "fan_cnt": 3611,
+      "sub_cnt": 51
     },
     {
       "id": "kyerey5152",
@@ -25924,6 +26116,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "lyr7sj",
+      "nick": "이예콩",
+      "fan_cnt": 2657,
+      "sub_cnt": 62
+    },
+    {
       "id": "lyw49",
       "nick": "파쇄축",
       "fan_cnt": 16662,
@@ -26068,6 +26266,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "mak0ng",
+      "nick": "김마꽁",
+      "fan_cnt": 1022,
+      "sub_cnt": 16
+    },
+    {
       "id": "mak103sh",
       "nick": "-나영",
       "fan_cnt": 1517,
@@ -26084,6 +26288,12 @@
       "nick": "씨건",
       "fan_cnt": 6998,
       "sub_cnt": 2
+    },
+    {
+      "id": "malchapp",
+      "nick": "말랑찹쌀1",
+      "fan_cnt": 3132,
+      "sub_cnt": 59
     },
     {
       "id": "malde",
@@ -26270,6 +26480,12 @@
       "nick": "좀비용가리",
       "fan_cnt": 1752,
       "sub_cnt": 0
+    },
+    {
+      "id": "mary3333",
+      "nick": "챈니.:*♡",
+      "fan_cnt": 1355,
+      "sub_cnt": 23
     },
     {
       "id": "mary354",
@@ -27148,6 +27364,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "minsu950814",
+      "nick": "쑤입니다",
+      "fan_cnt": 1,
+      "sub_cnt": 0
+    },
+    {
       "id": "minsukv1",
       "nick": "[S♥B]또뜬별",
       "fan_cnt": 8596,
@@ -27238,6 +27460,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "misovley",
+      "nick": "미소빵구",
+      "fan_cnt": 1397,
+      "sub_cnt": 119
+    },
+    {
       "id": "misspark",
       "nick": "박지희♥",
       "fan_cnt": 4910,
@@ -27320,6 +27548,12 @@
       "nick": "맨유박사",
       "fan_cnt": 1048,
       "sub_cnt": 1
+    },
+    {
+      "id": "mjh7343",
+      "nick": "문찌♥",
+      "fan_cnt": 4420,
+      "sub_cnt": 18
     },
     {
       "id": "mjhdjddk77",
@@ -27656,6 +27890,12 @@
       "nick": "문월:-)",
       "fan_cnt": 212749,
       "sub_cnt": 307
+    },
+    {
+      "id": "moowoos2",
+      "nick": "깅무우",
+      "fan_cnt": 2353,
+      "sub_cnt": 52
     },
     {
       "id": "morgan427",
@@ -28310,6 +28550,12 @@
       "nick": "김나랑TV",
       "fan_cnt": 5404,
       "sub_cnt": 0
+    },
+    {
+      "id": "naranggu99",
+      "nick": "사일_",
+      "fan_cnt": 1375,
+      "sub_cnt": 42
     },
     {
       "id": "nasca1004",
@@ -29164,6 +29410,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "nrnrdl46",
+      "nick": "김국이.",
+      "fan_cnt": 1609,
+      "sub_cnt": 2
+    },
+    {
       "id": "nrudfkr38",
       "nick": "손복길",
       "fan_cnt": 3572,
@@ -29266,6 +29518,12 @@
       "sub_cnt": 33
     },
     {
+      "id": "nvbn114",
+      "nick": "♥앙혜원",
+      "fan_cnt": 2779,
+      "sub_cnt": 31
+    },
+    {
       "id": "nwhdkfk4525",
       "nick": "조아라♡",
       "fan_cnt": 3843,
@@ -29354,6 +29612,12 @@
       "nick": "남뚱이.",
       "fan_cnt": 1062,
       "sub_cnt": 15
+    },
+    {
+      "id": "nymjy99961",
+      "nick": "차지예",
+      "fan_cnt": 3465,
+      "sub_cnt": 151
     },
     {
       "id": "nyopch1",
@@ -29932,6 +30196,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "oooooii",
+      "nick": "김두부♥",
+      "fan_cnt": 2984,
+      "sub_cnt": 26
+    },
+    {
       "id": "ooooomc",
       "nick": "경욱",
       "fan_cnt": 1273,
@@ -30278,6 +30548,12 @@
       "nick": "파깡",
       "fan_cnt": 5204,
       "sub_cnt": 74
+    },
+    {
+      "id": "pakr30632",
+      "nick": "오파리",
+      "fan_cnt": 1042,
+      "sub_cnt": 2
     },
     {
       "id": "paldong83",
@@ -32398,6 +32674,12 @@
       "sub_cnt": 3
     },
     {
+      "id": "qweasd12",
+      "nick": "qweasd12(1)",
+      "fan_cnt": 0,
+      "sub_cnt": 0
+    },
+    {
       "id": "qweasd3456",
       "nick": "바밍_",
       "fan_cnt": 43312,
@@ -32962,6 +33244,12 @@
       "sub_cnt": 1
     },
     {
+      "id": "rhkrgudtls1",
+      "nick": "곽형신",
+      "fan_cnt": 2345,
+      "sub_cnt": 2
+    },
+    {
       "id": "rhkstn2708",
       "nick": "아카리마데",
       "fan_cnt": 1142,
@@ -33368,6 +33656,12 @@
       "nick": "樂원코인좋아",
       "fan_cnt": 358,
       "sub_cnt": 0
+    },
+    {
+      "id": "rladn1",
+      "nick": "우렝잉",
+      "fan_cnt": 1487,
+      "sub_cnt": 29
     },
     {
       "id": "rladntlr38",
@@ -34502,6 +34796,12 @@
       "nick": "빛베리님♡",
       "fan_cnt": 82141,
       "sub_cnt": 1
+    },
+    {
+      "id": "s970824",
+      "nick": "춘빵이",
+      "fan_cnt": 9319,
+      "sub_cnt": 32
     },
     {
       "id": "sa03030",
@@ -36682,6 +36982,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "sksvkeh89",
+      "nick": "머더",
+      "fan_cnt": 115867,
+      "sub_cnt": 85
+    },
+    {
       "id": "skswhdkgo",
       "nick": "세글자♡",
       "fan_cnt": 446417,
@@ -37394,6 +37700,12 @@
       "nick": "쑴댕♥",
       "fan_cnt": 3717,
       "sub_cnt": 83
+    },
+    {
+      "id": "soondeoki",
+      "nick": "빅순덕",
+      "fan_cnt": 1063,
+      "sub_cnt": 31
     },
     {
       "id": "soonhani",
@@ -40264,6 +40576,12 @@
       "sub_cnt": 26
     },
     {
+      "id": "tlsdbqls118",
+      "nick": "유백♥",
+      "fan_cnt": 8487,
+      "sub_cnt": 92
+    },
+    {
       "id": "tlseh58",
       "nick": "syukmanOwO",
       "fan_cnt": 32145,
@@ -40420,6 +40738,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "tmdrudwkdwkd",
+      "nick": "릉빵이",
+      "fan_cnt": 1498,
+      "sub_cnt": 6
+    },
+    {
       "id": "tmdwkdwkd2",
       "nick": "공탄이",
       "fan_cnt": 5052,
@@ -40478,6 +40802,12 @@
       "nick": "BJ동글♥",
       "fan_cnt": 1190,
       "sub_cnt": 0
+    },
+    {
+      "id": "tmtdd22",
+      "nick": "아인이♥",
+      "fan_cnt": 13963,
+      "sub_cnt": 52
     },
     {
       "id": "tmvpdltmqk12",
@@ -41128,6 +41458,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "tsumya",
+      "nick": "츠먀",
+      "fan_cnt": 1622,
+      "sub_cnt": 114
+    },
+    {
       "id": "tt01943",
       "nick": "물께용",
       "fan_cnt": 2125,
@@ -41180,6 +41516,12 @@
       "nick": "[TB]태봉",
       "fan_cnt": 13004,
       "sub_cnt": 0
+    },
+    {
+      "id": "tuna3991",
+      "nick": "여리♥",
+      "fan_cnt": 4349,
+      "sub_cnt": 39
     },
     {
       "id": "turyyy",
@@ -42130,6 +42472,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "washabi8282",
+      "nick": "♡리율♡",
+      "fan_cnt": 3681,
+      "sub_cnt": 59
+    },
+    {
       "id": "wassup01",
       "nick": "별하예*",
       "fan_cnt": 1181,
@@ -42152,6 +42500,12 @@
       "nick": "체리베리망고",
       "fan_cnt": 2912,
       "sub_cnt": 3
+    },
+    {
+      "id": "wbcpo2",
+      "nick": "난정서",
+      "fan_cnt": 2051,
+      "sub_cnt": 2
     },
     {
       "id": "wbs5596",
@@ -44944,6 +45298,12 @@
       "sub_cnt": 0
     },
     {
+      "id": "yeonju1209",
+      "nick": "연주홍",
+      "fan_cnt": 1069,
+      "sub_cnt": 8
+    },
+    {
       "id": "yeonwoonayng",
       "nick": "우냥v",
       "fan_cnt": 5735,
@@ -45536,6 +45896,12 @@
       "nick": "새차미",
       "fan_cnt": 1298,
       "sub_cnt": 1
+    },
+    {
+      "id": "yooys85",
+      "nick": "용스타",
+      "fan_cnt": 1901,
+      "sub_cnt": 58
     },
     {
       "id": "yotsubakoe",
